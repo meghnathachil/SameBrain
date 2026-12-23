@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Same Brain</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">samebrain<span>.</span></div>
+
+        <nav>
+            <button id="sound-button">Sound: On</button>
+            <button id="stats-button">Statistics</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="intro">
+            <p class="eyebrow">THE WORD CONNECTION GAME</p>
+            <h1>Think alike.</h1>
+            <p>Five words. One connection. 25 seconds.</p>
+        </div>
+
+        <div class="modes">
+            <button id="daily-mode" class="mode active">
+                Daily Challenge
+            </button>
+
+            <button id="endless-mode" class="mode">
+                Endless
+            </button>
+        </div>
+
+        <div class="game-info">
+            <div>
+                <p class="label">ROUND</p>
+                <h2 id="round">01</h2>
+            </div>
+
+            <div class="difficulty-info">
+                <p class="label">DIFFICULTY</p>
+                <h2 id="difficulty">Easy</h2>
+            </div>
+
+            <div>
+                <p class="label">STREAK</p>
+                <h2 id="streak">0</h2>
+            </div>
+        </div>
+
+        <section id="arena">
+
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="orbit orbit-three"></div>
+
+            <svg id="connections" viewBox="0 0 500 400"
+                preserveAspectRatio="none">
+                <line x1="250" y1="200" x2="250" y2="40"/>
+                <line x1="250" y1="200" x2="425" y2="140"/>
+                <line x1="250" y1="200" x2="365" y2="332"/>
+                <line x1="250" y1="200" x2="135" y2="332"/>
+                <line x1="250" y1="200" x2="75" y2="140"/>
+            </svg>
+
+            <div id="timer-ring">
+                <div class="timer-inner">
+                    <span id="timer">25</span>
+                    <span id="timer-label">SECONDS</span>
+                </div>
+            </div>
+
+            <div id="clues">
+                <div class="clue">?</div>
+                <div class="clue">?</div>
+                <div class="clue">?</div>
+                <div class="clue">?</div>
+                <div class="clue">?</div>
+            </div>
+
+            <div id="particles"></div>
+
+        </section>
+
+        <h2 class="question">What connects them?</h2>
+
+        <button id="start-button" class="primary">
+            Start game →
+        </button>
+
+        <form id="guess-form" hidden>
+            <input
+                type="text"
+                id="guess"
+                placeholder="Type your answer..."
+                autocomplete="off"
+            >
+
+            <button type="submit" class="primary">
+                Connect →
+            </button>
+        </form>
+
+        <p id="message">Ready when you are.</p>
+
+        <button id="reveal-button" class="text-button" hidden>
+            Reveal answer
+        </button>
+
+        <button id="next-button" class="primary" hidden>
+            Next puzzle →
+        </button>
+
+        <div class="progress-section">
+            <div class="progress-label">
+                <span>Connection milestone</span>
+                <span id="progress-text">0 / 5</span>
+            </div>
+
+            <div id="progress"></div>
+        </div>
+
+        <div class="scoreboard">
+            <div>
+                <p class="label">SCORE</p>
+                <h2 id="score">0</h2>
+            </div>
+
+            <div>
+                <p class="label">SOLVED</p>
+                <h2 id="solved">0</h2>
+            </div>
+
+            <div>
+                <p class="label">BEST TIME</p>
+                <h2 id="best-time">--</h2>
+            </div>
+        </div>
+
+    </main>
+
+    <dialog id="stats-dialog">
+        <h2>Your statistics</h2>
+
+        <div class="stat-row">
+            <span>Total solved</span>
+            <strong id="total-solved">0</strong>
+        </div>
+
+        <div class="stat-row">
+            <span>High score</span>
+            <strong id="high-score">0</strong>
+        </div>
+
+        <div class="stat-row">
+            <span>Best streak</span>
+            <strong id="best-streak">0</strong>
+        </div>
+
+        <div class="stat-row">
+            <span>Fastest answer</span>
+            <strong id="fastest-answer">--</strong>
+        </div>
+
+        <button id="close-stats" class="primary">
+            Close
+        </button>
+    </dialog>
+
+    <footer>
+        Great minds think alike.
+    </footer>
+
+    <script src="game.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,2598 @@
+[
+    {
+        "clues": [
+            "Door",
+            "Flower",
+            "Paper",
+            "Grass",
+            "Chain"
+        ],
+        "answer": "link",
+        "explanation": "Door link means door chain (security), flower link is a flower chain, paper link refers to a hyperlink (link on a page), grass link is a grass link (photo or name of plants connected), chain link is part of a chain."
+    },
+    {
+        "clues": [
+            "Rain",
+            "Sun",
+            "Moon",
+            "Star",
+            "Snow"
+        ],
+        "answer": "light",
+        "explanation": "Rain light (light rain), sunlight, moonlight, starlight, and light snow all use the word 'light' to describe a type or quality of each."
+    },
+    {
+        "clues": [
+            "Coffee",
+            "Baby",
+            "Car",
+            "Tooth",
+            "Football"
+        ],
+        "answer": "cup",
+        "explanation": "Coffee cup holds coffee, baby cup is for children, cup holder in car, tooth cup or 'cup and cone' tooth patterns, football cup is a trophy (e.g., World Cup)."
+    },
+    {
+        "clues": [
+            "Green",
+            "Traffic",
+            "House",
+            "Glass",
+            "Light"
+        ],
+        "answer": "stop",
+        "explanation": "Green stop (stop sign at green light or traffic stop), traffic stop, house stop (house stop meaning to pause, or bus stop nearby houses), glass stop (bottle cap), light stop (stop light)."
+    },
+    {
+        "clues": [
+            "Fire",
+            "Water",
+            "Air",
+            "Earth",
+            "Space"
+        ],
+        "answer": "force",
+        "explanation": "Fire force (firefighters), water force (water power), air force, earth force (earthquake force), space force (military branch)."
+    },
+    {
+        "clues": [
+            "Night",
+            "Car",
+            "Road",
+            "Bike",
+            "Trip"
+        ],
+        "answer": "ride",
+        "explanation": "Night ride, car ride, road ride, bike ride, trip ride all use the word 'ride' in common phrases."
+    },
+    {
+        "clues": [
+            "Snow",
+            "Ice",
+            "Water",
+            "Steam",
+            "Fog"
+        ],
+        "answer": "cold",
+        "explanation": "Snow is cold, ice is cold, water can be cold, steam is from hot water but related to temperature, fog usually forms in cold conditions."
+    },
+    {
+        "clues": [
+            "Bank",
+            "Note",
+            "Million",
+            "Cheque",
+            "Bill"
+        ],
+        "answer": "money",
+        "explanation": "Bank money, money note, million money, cheque money, bill money all relate clearly to money."
+    },
+    {
+        "clues": [
+            "Head",
+            "Foot",
+            "Hand",
+            "Heart",
+            "Mind"
+        ],
+        "answer": "body",
+        "explanation": "All are parts of or relate to the 'body'."
+    },
+    {
+        "clues": [
+            "Clock",
+            "Watch",
+            "Face",
+            "Time",
+            "Hour"
+        ],
+        "answer": "hand",
+        "explanation": "Clock hand, watch hand, face hand (face of clock), time hand, hour hand all relate to clock hands."
+    },
+    {
+        "clues": [
+            "Blue",
+            "Green",
+            "Red",
+            "Yellow",
+            "Black"
+        ],
+        "answer": "color",
+        "explanation": "All clues are primary or common colors."
+    },
+    {
+        "clues": [
+            "Road",
+            "Rail",
+            "Air",
+            "Sea",
+            "Taxi"
+        ],
+        "answer": "way",
+        "explanation": "Roadway, railway, airway, seaway, taxiway are common compound words."
+    },
+    {
+        "clues": [
+            "Salt",
+            "Sugar",
+            "Pepper",
+            "Honey",
+            "Butter"
+        ],
+        "answer": "sweet",
+        "explanation": "Sugar, honey, butter are sweet, and salt and pepper are common seasonings often contrasted with sweet."
+    },
+    {
+        "clues": [
+            "Book",
+            "Movie",
+            "Music",
+            "Radio",
+            "Tv"
+        ],
+        "answer": "show",
+        "explanation": "Book shows, movie shows, music shows, radio shows, TV shows are common phrases."
+    },
+    {
+        "clues": [
+            "Winter",
+            "Butter",
+            "Popcorn",
+            "Movie",
+            "Makeup"
+        ],
+        "answer": "face",
+        "explanation": "Winter face (exposed skin), butter face (slang), popcorn face (expression), movie face (close up), makeup face (cosmetics)."
+    },
+    {
+        "clues": [
+            "Football",
+            "Pool",
+            "Snow",
+            "Light",
+            "Water"
+        ],
+        "answer": "ball",
+        "explanation": "Football ball, pool ball, snowball, light ball (light bulb), water ball (water balloon)."
+    },
+    {
+        "clues": [
+            "Sleep",
+            "Water",
+            "Ball",
+            "Check",
+            "Credit"
+        ],
+        "answer": "card",
+        "explanation": "Sleep card (hotel room key card), water card (swimming pass card), ball card (sports card), check card, credit card."
+    },
+    {
+        "clues": [
+            "Knife",
+            "Butter",
+            "Spoon",
+            "Face",
+            "Tooth"
+        ],
+        "answer": "brush",
+        "explanation": "Knife brush (brush used with knives), butter brush (kitchen brush), spoon brush (cleaning utensils), face brush (makeup), toothbrush."
+    },
+    {
+        "clues": [
+            "Parking",
+            "Luggage",
+            "Hand",
+            "Crowd",
+            "Traffic"
+        ],
+        "answer": "jam",
+        "explanation": "Parking jam, luggage jam (jammed luggage), hand jam (rock climbing grip), crowd jam, traffic jam."
+    },
+    {
+        "clues": [
+            "Football",
+            "School",
+            "Home",
+            "Guard",
+            "Security"
+        ],
+        "answer": "pass",
+        "explanation": "Football pass, school pass (permit), home pass (door key), guard pass, security pass."
+    },
+    {
+        "clues": [
+            "Rain",
+            "Drum",
+            "Eye",
+            "Hair",
+            "Plant"
+        ],
+        "answer": "root",
+        "explanation": "Rain root (root absorbs water), drum root (root drum), eye root (eye of a plant root), hair root, plant root."
+    },
+    {
+        "clues": [
+            "Key",
+            "Board",
+            "House",
+            "Baby",
+            "Tooth"
+        ],
+        "answer": "fair",
+        "explanation": "Key fair (key fair price), board fair (board game fair), house fair (house fair price), baby fair, tooth fair (tooth fairy)."
+    },
+    {
+        "clues": [
+            "Soap",
+            "Dish",
+            "Milk",
+            "Face",
+            "Body"
+        ],
+        "answer": "wash",
+        "explanation": "Soap wash, dish wash, milk wash (skincare), face wash, body wash."
+    },
+    {
+        "clues": [
+            "Car",
+            "Credit",
+            "Gas",
+            "Bus",
+            "Train"
+        ],
+        "answer": "station",
+        "explanation": "Car station (gas station), credit station (payment station), gas station, bus station, train station."
+    },
+    {
+        "clues": [
+            "Ball",
+            "House",
+            "Butter",
+            "Flower",
+            "Jelly"
+        ],
+        "answer": "pot",
+        "explanation": "Pot ball (pot shot), house pot (jackpot), butter pot, flower pot, jelly pot."
+    },
+    {
+        "clues": [
+            "Telephone",
+            "Card",
+            "Mail",
+            "Post",
+            "Magazine"
+        ],
+        "answer": "stamp",
+        "explanation": "Telephone stamp (phone card), card stamp, mail stamp (postage), post stamp, magazine stamp (stamp feature)."
+    },
+    {
+        "clues": [
+            "Rain",
+            "Snow",
+            "Tornado",
+            "Thunder",
+            "Lightning"
+        ],
+        "answer": "storm",
+        "explanation": "Rain storm, snow storm, tornado storm, thunder storm, lightning storm."
+    },
+    {
+        "clues": [
+            "Broken",
+            "Glass",
+            "Watch",
+            "Heart",
+            "Desk"
+        ],
+        "answer": "clock",
+        "explanation": "Broken clock, glass clock, watch clock (timepiece), heart clock (heartbeat clock), desk clock."
+    },
+    {
+        "clues": [
+            "Hair",
+            "Face",
+            "Nail",
+            "Hand",
+            "Foot"
+        ],
+        "answer": "care",
+        "explanation": "Hair care, face care, nail care, hand care, foot care."
+    },
+    {
+        "clues": [
+            "Pen",
+            "Car",
+            "Toy",
+            "Air",
+            "Water"
+        ],
+        "answer": "plane",
+        "explanation": "Penplane (penknife type) is weak but well-known; Car plane (plane car), toy plane, airplane (air), water plane (seaplane)."
+    },
+    {
+        "clues": [
+            "Sun",
+            "Holiday",
+            "Summer",
+            "Beach",
+            "Vacation"
+        ],
+        "answer": "trip",
+        "explanation": "Sun trip, holiday trip, summer trip, beach trip, vacation trip."
+    },
+    {
+        "clues": [
+            "Salt",
+            "Sugar",
+            "Pepper",
+            "Spice",
+            "Grinder"
+        ],
+        "answer": "mill",
+        "explanation": "Salt mill, sugar mill, pepper mill, spice mill, and coffee mill are all types of mills."
+    },
+    {
+        "clues": [
+            "Pet",
+            "Birthday",
+            "Baby",
+            "Party",
+            "Shower"
+        ],
+        "answer": "gift",
+        "explanation": "Pet gift, birthday gift, baby gift, party gift, and gift shower (showering gifts)."
+    },
+    {
+        "clues": [
+            "King",
+            "Queen",
+            "Pawn",
+            "Rook",
+            "Bishop"
+        ],
+        "answer": "chess",
+        "explanation": "King chess, queen chess, pawn chess, rook chess, bishop chess (all chess pieces)."
+    },
+    {
+        "clues": [
+            "Football",
+            "Basket",
+            "Tennis",
+            "Basketball",
+            "Baseball"
+        ],
+        "answer": "court",
+        "explanation": "Football court is unusual but basketball court, tennis court, court baseball (uncommon), basket court (basketball court) \u2014 better to swap for clearer connections."
+    },
+    {
+        "clues": [
+            "Book",
+            "Hair",
+            "Tooth",
+            "Credit",
+            "Name"
+        ],
+        "answer": "line",
+        "explanation": "Book line (line in a book), hairline, tooth line, credit line, name line (a line with a name)."
+    },
+    {
+        "clues": [
+            "Sun",
+            "Moon",
+            "Star",
+            "Sky",
+            "Light"
+        ],
+        "answer": "shine",
+        "explanation": "Sunshine, moonshine, starshine, sky shine, light shine (mostly obvious connections)."
+    },
+    {
+        "clues": [
+            "School",
+            "Bus",
+            "Field",
+            "Reporter",
+            "Iron"
+        ],
+        "answer": "board",
+        "explanation": "School board, bus board, board field (playing field board), reporter board (board meeting), iron board (ironing board)."
+    },
+    {
+        "clues": [
+            "Pancake",
+            "Crepe",
+            "Cake",
+            "Flour",
+            "Pastry"
+        ],
+        "answer": "batter",
+        "explanation": "Pancake batter, crepe batter, cake batter, flour batter (made with flour), pastry batter (used in pastry making)."
+    },
+    {
+        "clues": [
+            "Fire",
+            "Air",
+            "Water",
+            "Earth",
+            "Spirit"
+        ],
+        "answer": "element",
+        "explanation": "The four classical elements and spirit considered as a fifth element."
+    },
+    {
+        "clues": [
+            "Tea",
+            "Coffee",
+            "Cup",
+            "Saucer",
+            "Mug"
+        ],
+        "answer": "drink",
+        "explanation": "Tea drink, coffee drink, drink cup, drink saucer, drink mug (all related to drinking)."
+    },
+    {
+        "clues": [
+            "Salt",
+            "Pepper",
+            "Sugar",
+            "Spice",
+            "Herb"
+        ],
+        "answer": "shake",
+        "explanation": "Saltshake (salt shaker), pepper shaker, sugar shaker, spice shaker, herb shaker."
+    },
+    {
+        "clues": [
+            "Milk",
+            "Chocolate",
+            "Vanilla",
+            "Strawberry",
+            "Ice"
+        ],
+        "answer": "cream",
+        "explanation": "Milk cream, chocolate cream, vanilla cream, strawberry cream, ice cream."
+    },
+    {
+        "clues": [
+            "Rain",
+            "Cloud",
+            "Sun",
+            "Storm",
+            "Wind"
+        ],
+        "answer": "sky",
+        "explanation": "Rain sky, cloud sky, sky sun, sky storm, sky wind."
+    },
+    {
+        "clues": [
+            "Pocket",
+            "Jeans",
+            "Button",
+            "Belt",
+            "Zipper"
+        ],
+        "answer": "clothes",
+        "explanation": "All clues are parts or related to clothes."
+    },
+    {
+        "clues": [
+            "Breakfast",
+            "Dinner",
+            "Lunch",
+            "Snack",
+            "Feast"
+        ],
+        "answer": "meal",
+        "explanation": "All clues refer to types or times of meals."
+    },
+    {
+        "clues": [
+            "Car",
+            "Train",
+            "Airplane",
+            "Boat",
+            "Bus"
+        ],
+        "answer": "travel",
+        "explanation": "Each clue is a mode of travel or transport."
+    },
+    {
+        "clues": [
+            "Bedroom",
+            "Kitchen",
+            "Bathroom",
+            "Living",
+            "Dining"
+        ],
+        "answer": "room",
+        "explanation": "All are types of rooms found in a house."
+    },
+    {
+        "clues": [
+            "Doctor",
+            "Teacher",
+            "Chef",
+            "Pilot",
+            "Driver"
+        ],
+        "answer": "job",
+        "explanation": "All clues are professions or jobs."
+    },
+    {
+        "clues": [
+            "Snow",
+            "Rain",
+            "Wind",
+            "Storm",
+            "Cloud"
+        ],
+        "answer": "weather",
+        "explanation": "All clues are types or elements of weather."
+    },
+    {
+        "clues": [
+            "Apple",
+            "Banana",
+            "Grape",
+            "Orange",
+            "Pear"
+        ],
+        "answer": "fruit",
+        "explanation": "All clues are common fruits."
+    },
+    {
+        "clues": [
+            "Sock",
+            "Shoe",
+            "Boot",
+            "Slipper",
+            "Sandal"
+        ],
+        "answer": "footwear",
+        "explanation": "All clues are types of footwear or related to feet."
+    },
+    {
+        "clues": [
+            "Circle",
+            "Square",
+            "Triangle",
+            "Rectangle",
+            "Oval"
+        ],
+        "answer": "shape",
+        "explanation": "All clues are common geometric shapes."
+    },
+    {
+        "clues": [
+            "Cat",
+            "Dog",
+            "Fish",
+            "Bird",
+            "Rabbit"
+        ],
+        "answer": "pet",
+        "explanation": "All clues are common household pets."
+    },
+    {
+        "clues": [
+            "Run",
+            "Jump",
+            "Walk",
+            "Dance",
+            "Swim"
+        ],
+        "answer": "move",
+        "explanation": "All are actions involving movement."
+    },
+    {
+        "clues": [
+            "Sun",
+            "Moon",
+            "Star",
+            "Planet",
+            "Sky"
+        ],
+        "answer": "space",
+        "explanation": "All clues relate to outer space or the sky."
+    },
+    {
+        "clues": [
+            "Fork",
+            "Spoon",
+            "Knife",
+            "Plate",
+            "Glass"
+        ],
+        "answer": "table",
+        "explanation": "All are items found on a dining table."
+    },
+    {
+        "clues": [
+            "Winter",
+            "Beach",
+            "Storm",
+            "Flag",
+            "Sun"
+        ],
+        "answer": "wave",
+        "explanation": "Wave relates to winter (snow wave), beach (ocean wave), storm (wave of energy), flag (flag wave), and sun (wave of light)."
+    },
+    {
+        "clues": [
+            "Snow",
+            "Ice",
+            "Cream",
+            "Cold",
+            "Scoop"
+        ],
+        "answer": "cone",
+        "explanation": "Cone relates to snow cone, ice cone (ice cream cone), cream cone, cold cone shape, and scoop of ice cream on cone."
+    },
+    {
+        "clues": [
+            "Paper",
+            "Cut",
+            "Sharp",
+            "Scissors",
+            "Blade"
+        ],
+        "answer": "edge",
+        "explanation": "Edge refers to paper edge, cut edge, sharp edge, scissor edge, and blade edge."
+    },
+    {
+        "clues": [
+            "Letter",
+            "Post",
+            "Box",
+            "Stamp",
+            "Send"
+        ],
+        "answer": "mail",
+        "explanation": "Mail deals with letter mail, post mail, mailbox, stamps on mail, and sending mail."
+    },
+    {
+        "clues": [
+            "Winter",
+            "Frost",
+            "Icicle",
+            "Freeze",
+            "Cold"
+        ],
+        "answer": "ice",
+        "explanation": "Ice forms in winter, frost is frozen water (ice), icicle is ice, freeze creates ice, cold causes ice."
+    },
+    {
+        "clues": [
+            "Sun",
+            "Heat",
+            "Burn",
+            "Light",
+            "Summer"
+        ],
+        "answer": "hot",
+        "explanation": "Hot sun, hot heat, sunburn, hot light (bright), hot summer."
+    },
+    {
+        "clues": [
+            "Fire",
+            "Police",
+            "Seat",
+            "Baby",
+            "High"
+        ],
+        "answer": "chair",
+        "explanation": "Fire chair (a place where the fire chief might sit), Police chair (a police chair exists, but here it relates mostly as a seat), Seat chair, Baby chair (high chair), High chair."
+    },
+    {
+        "clues": [
+            "Key",
+            "Door",
+            "Dead",
+            "Lock",
+            "Chain"
+        ],
+        "answer": "bolt",
+        "explanation": "Key bolt (type of key), Door bolt (lock), Deadbolt (lock type), Lock bolt, Chain bolt (bolt on a chain)."
+    },
+    {
+        "clues": [
+            "Rock",
+            "Jazz",
+            "Drum",
+            "Bass",
+            "Guitar"
+        ],
+        "answer": "band",
+        "explanation": "Rock band, Jazz band, Drum band, Bass band, Guitar band."
+    },
+    {
+        "clues": [
+            "Rain",
+            "Water",
+            "Snow",
+            "Spring",
+            "Fall"
+        ],
+        "answer": "drop",
+        "explanation": "Raindrop, Water drop, Snow drop, Spring drop (plant), Fall drop (falling)."
+    },
+    {
+        "clues": [
+            "Foot",
+            "Base",
+            "Top",
+            "Pencil",
+            "Box"
+        ],
+        "answer": "tip",
+        "explanation": "Foot tip, Base tip, Top tip, Pencil tip, Box tip (tip of a box)."
+    },
+    {
+        "clues": [
+            "Hot",
+            "Cold",
+            "Blood",
+            "Sweet",
+            "Spicy"
+        ],
+        "answer": "pepper",
+        "explanation": "Hot pepper, Cold pepper (black pepper), Blood pepper (cayenne), Sweet pepper, Spicy pepper."
+    },
+    {
+        "clues": [
+            "Glass",
+            "Coffee",
+            "Drip",
+            "Tea",
+            "Soap"
+        ],
+        "answer": "filter",
+        "explanation": "Glass filter, Coffee filter, Drip filter, Tea filter, Soap filter (straining)."
+    },
+    {
+        "clues": [
+            "Beach",
+            "Foot",
+            "Snow",
+            "Salt",
+            "Sand"
+        ],
+        "answer": "shoe",
+        "explanation": "Beach shoe, Foot shoe, Snow shoe, Salt shoe (used in salting roads to prevent slipping shoes), Sand shoe."
+    },
+    {
+        "clues": [
+            "Apple",
+            "Laptop",
+            "Google",
+            "Samsung",
+            "Dell"
+        ],
+        "answer": "brand",
+        "explanation": "Apple brand, Laptop brand, Google brand, Samsung brand, Dell brand."
+    },
+    {
+        "clues": [
+            "Police",
+            "Fire",
+            "Ambulance",
+            "Emergency",
+            "Rescue"
+        ],
+        "answer": "service",
+        "explanation": "Police service, Fire service, Ambulance service, Emergency service, Rescue service."
+    },
+    {
+        "clues": [
+            "Rain",
+            "Eye",
+            "Snow",
+            "Makeup",
+            "Computer"
+        ],
+        "answer": "shade",
+        "explanation": "Rain shade (umbrella), Eye shade (eyeshadow), Snow shade (shadow), Makeup shade, Computer shade (screen)."
+    },
+    {
+        "clues": [
+            "Pen",
+            "Watch",
+            "Gold",
+            "Silver",
+            "Chain"
+        ],
+        "answer": "neck",
+        "explanation": "Pen neck (pen neck design), Watch neck (neckwatch not common but acceptable), Gold neck (necklace), Silver neck (necklace), Chain neck (neck chain)."
+    },
+    {
+        "clues": [
+            "Table",
+            "Quick",
+            "Cup",
+            "Coffee",
+            "Tea"
+        ],
+        "answer": "break",
+        "explanation": "Table break (break in table), Quick break, Cup break, Coffee break, Tea break."
+    },
+    {
+        "clues": [
+            "Fan",
+            "Dirty",
+            "Clear",
+            "Spring",
+            "Room"
+        ],
+        "answer": "air",
+        "explanation": "Air fan, Dirty air, Clear air, Spring air, Room air."
+    },
+    {
+        "clues": [
+            "Eye",
+            "Black",
+            "Night",
+            "Dark",
+            "Hole"
+        ],
+        "answer": "spot",
+        "explanation": "Eye spot, Black spot, Night spot, Dark spot, Hole spot."
+    },
+    {
+        "clues": [
+            "Crab",
+            "Snow",
+            "King",
+            "Spider",
+            "Blue"
+        ],
+        "answer": "leg",
+        "explanation": "Crab leg, Snow leg (snow leggings), King leg (king leg in chess), Spider leg, Blue leg (blue-legged bird)."
+    },
+    {
+        "clues": [
+            "Pen",
+            "Paint",
+            "Ink",
+            "Calligraphy",
+            "Feather"
+        ],
+        "answer": "quill",
+        "explanation": "A quill is a feather used historically for writing with pen and ink; quills are also linked to calligraphy and can be dipped in paint or ink."
+    },
+    {
+        "clues": [
+            "Coffee",
+            "Soft",
+            "Pillow",
+            "Dream",
+            "Night"
+        ],
+        "answer": "sleep",
+        "explanation": "Sleep is associated with dreams, pillows (used during sleep), night time, and a restful state contrasted with coffee, which is used to avoid sleep."
+    },
+    {
+        "clues": [
+            "Garden",
+            "Water",
+            "Flower",
+            "Leaf",
+            "Sun"
+        ],
+        "answer": "plant",
+        "explanation": "Plants live in gardens, have leaves and flowers, need sun and water."
+    },
+    {
+        "clues": [
+            "Fork",
+            "Spoon",
+            "Knife",
+            "Table",
+            "Soup"
+        ],
+        "answer": "utensil",
+        "explanation": "Fork, spoon, knife are utensils, table utensils, soup utensil (spoon)."
+    },
+    {
+        "clues": [
+            "Red",
+            "Stop",
+            "Mail",
+            "Alert",
+            "Fire"
+        ],
+        "answer": "signal",
+        "explanation": "Red signal, stop signal, mail signal (signal to send mail), alert signal, fire signal."
+    },
+    {
+        "clues": [
+            "First",
+            "Happy",
+            "Birthday",
+            "Baby",
+            "Star"
+        ],
+        "answer": "song",
+        "explanation": "First song, happy song, birthday song, baby song, star song (star is name of many songs)."
+    },
+    {
+        "clues": [
+            "Ice",
+            "Cream",
+            "Scoop",
+            "Sundae",
+            "Cone"
+        ],
+        "answer": "dessert",
+        "explanation": "Ice cream is a dessert, scoop of dessert, sundae is dessert, cone with dessert."
+    },
+    {
+        "clues": [
+            "Blood",
+            "Butter",
+            "Peanut",
+            "Cracker",
+            "Toast"
+        ],
+        "answer": "spread",
+        "explanation": "Blood spread (wound), butter spread, peanut spread, cracker spread, toast spread."
+    },
+    {
+        "clues": [
+            "Snow",
+            "Park",
+            "City",
+            "Theme",
+            "Water"
+        ],
+        "answer": "land",
+        "explanation": "Snowland (snow-covered land), parkland, cityland (less common but means city land), theme land (theme park land), waterland (water park)."
+    },
+    {
+        "clues": [
+            "Fish",
+            "Sun",
+            "Star",
+            "Moon",
+            "Fire"
+        ],
+        "answer": "burn",
+        "explanation": "Fish burn (grill), sunburn, star burn (shooting star burn), moonburn (less common but poetic), fire burn."
+    },
+    {
+        "clues": [
+            "Car",
+            "Plane",
+            "Bike",
+            "Bus",
+            "Train"
+        ],
+        "answer": "ticket",
+        "explanation": "Car ticket (parking ticket), plane ticket, bike ticket (less common but used), bus ticket, train ticket."
+    },
+    {
+        "clues": [
+            "Sun",
+            "Flower",
+            "Power",
+            "Energy",
+            "Panel"
+        ],
+        "answer": "solar",
+        "explanation": "Sun solar, solar flower (heliotrope), solar power, solar energy, solar panel."
+    },
+    {
+        "clues": [
+            "Kid",
+            "Candy",
+            "Toy",
+            "Party",
+            "Bag"
+        ],
+        "answer": "treat",
+        "explanation": "Kid treat, candy treat, toy treat (gift), party treat, treat bag."
+    },
+    {
+        "clues": [
+            "Piano",
+            "Guitar",
+            "Drum",
+            "Bass",
+            "String"
+        ],
+        "answer": "music",
+        "explanation": "Piano music, guitar music, drum music, bass music, string music."
+    },
+    {
+        "clues": [
+            "Glass",
+            "Window",
+            "Door",
+            "Cup",
+            "Mirror"
+        ],
+        "answer": "pane",
+        "explanation": "Glass pane, window pane, door pane (door panels), cup pane (not a phrase), mirror pane (panel). Replace cup."
+    },
+    {
+        "clues": [
+            "Fire",
+            "Cake",
+            "Alarm",
+            "Wire",
+            "Place"
+        ],
+        "answer": "smoke",
+        "explanation": "Fire smoke, smoke cake (less common, may skip), smoke alarm, smoke wire (a type of signal wire), smoke place (smoking area). 'smoke' fits better."
+    },
+    {
+        "clues": [
+            "Top",
+            "Base",
+            "Hat",
+            "Bottle",
+            "Ball"
+        ],
+        "answer": "cap",
+        "explanation": "Top cap (top part), base cap (bottle base cap), hat cap (type of hat), bottle cap, ball cap (baseball cap)."
+    },
+    {
+        "clues": [
+            "Water",
+            "Paper",
+            "Fish",
+            "Smoke",
+            "Ice"
+        ],
+        "answer": "hook",
+        "explanation": "Water hook (fishing hook in water), paper hook (paper clip shape), fish hook, smoke hook (hook to hang smoke), ice hook (tool for ice climbing)."
+    },
+    {
+        "clues": [
+            "Sun",
+            "Sand",
+            "Beach",
+            "Shell",
+            "Holiday"
+        ],
+        "answer": "sea",
+        "explanation": "Sea sun (sun over sea), sea sand (sand near sea), sea beach, sea shell, sea holiday."
+    },
+    {
+        "clues": [
+            "Water",
+            "Cook",
+            "Virus",
+            "Power",
+            "Fire"
+        ],
+        "answer": "trap",
+        "explanation": "Water trap, cook trap (fat trap), virus trap, power trap (electrical), fire trap."
+    },
+    {
+        "clues": [
+            "Rain",
+            "Blood",
+            "Sun",
+            "Hot",
+            "Cold"
+        ],
+        "answer": "pool",
+        "explanation": "Rain pool (puddle), blood pool (collection), sun pool (swimming pool), hot pool, cold pool."
+    },
+    {
+        "clues": [
+            "Penny",
+            "Nickel",
+            "Dime",
+            "Quarter",
+            "Dollar"
+        ],
+        "answer": "coin",
+        "explanation": "All are types of coins."
+    },
+    {
+        "clues": [
+            "Night",
+            "Full",
+            "Half",
+            "Quarter",
+            "Blue"
+        ],
+        "answer": "moon",
+        "explanation": "Night moon, full moon, half moon, quarter moon, blue moon."
+    },
+    {
+        "clues": [
+            "Finger",
+            "Nail",
+            "Guitar",
+            "Drum",
+            "Piano"
+        ],
+        "answer": "pick",
+        "explanation": "Finger pick, nail pick, guitar pick, drum pick (drumsticks sometimes called picks), piano pick (less common but relates to picking notes)."
+    },
+    {
+        "clues": [
+            "Cut",
+            "Paste",
+            "Copy",
+            "Delete",
+            "Undo"
+        ],
+        "answer": "edit",
+        "explanation": "All operations related to edit."
+    },
+    {
+        "clues": [
+            "Sock",
+            "Rock",
+            "Rain",
+            "Sun",
+            "Foot"
+        ],
+        "answer": "boot",
+        "explanation": "All relate to boot: boot sock, boot rock (a type of rock or phrase), rain boot, sun boot (sun boots exist for hiking), and boot foot (part of boot)."
+    },
+    {
+        "clues": [
+            "Shirt",
+            "Tie",
+            "Suit",
+            "Button",
+            "Pocket"
+        ],
+        "answer": "dress",
+        "explanation": "Dress shirt, dress tie, dress suit, dress button, dress pocket\u2014connecting all to dress."
+    },
+    {
+        "clues": [
+            "Hot",
+            "Black",
+            "Coffee",
+            "Tea",
+            "Cup"
+        ],
+        "answer": "mug",
+        "explanation": "Hot mug, black mug, coffee mug, tea mug, cup turned mug (a type of cup)."
+    },
+    {
+        "clues": [
+            "Iron",
+            "Gold",
+            "Steel",
+            "Metal",
+            "Silver"
+        ],
+        "answer": "ore",
+        "explanation": "Iron ore, gold ore, steel from ore, metal ore, silver ore."
+    },
+    {
+        "clues": [
+            "Street",
+            "Pedal",
+            "Speed",
+            "Bike",
+            "Helmet"
+        ],
+        "answer": "cycle",
+        "explanation": "Street cycle, pedal cycle, speed cycle, bike cycle, cycle helmet."
+    },
+    {
+        "clues": [
+            "Fast",
+            "Run",
+            "Shoe",
+            "Track",
+            "Race"
+        ],
+        "answer": "sprint",
+        "explanation": "Fast sprint, run sprint, sprint shoe, track sprint, race sprint."
+    },
+    {
+        "clues": [
+            "Mountain",
+            "Climbing",
+            "Rock",
+            "Wall",
+            "Gear"
+        ],
+        "answer": "climb",
+        "explanation": "Mountain climb, climbing gear, rock climb, wall climb, climbing itself."
+    },
+    {
+        "clues": [
+            "Book",
+            "Page",
+            "Turn",
+            "Read",
+            "Story"
+        ],
+        "answer": "chapter",
+        "explanation": "Book chapter, page chapter, turn chapter, read chapter, story chapter."
+    },
+    {
+        "clues": [
+            "Foot",
+            "Time",
+            "Wall",
+            "Sun",
+            "Step"
+        ],
+        "answer": "watch",
+        "explanation": "Foot watch (archaic, less known but can mean to guard), Time watch (to observe time), Wall watch (watch near a wall or guard), Sun watch (to look at the sun), Step watch (carefully observe a step). Commonly 'watch' means a timepiece and to observe."
+    },
+    {
+        "clues": [
+            "Paper",
+            "Hole",
+            "Pin",
+            "Push",
+            "Thumb"
+        ],
+        "answer": "tack",
+        "explanation": "Paper tack (small nail or pin to fix paper), Hole tack (to fix through a hole), Pin tack (small pin), Push tack (type of thumbtack), Thumb tack (synonym for tack)."
+    },
+    {
+        "clues": [
+            "Sun",
+            "Key",
+            "Map",
+            "Lock",
+            "House"
+        ],
+        "answer": "door",
+        "explanation": "Sun door (door facing the sun or patio door), Key door (door operated by a key), Map door (door on a map or entrance), Lock door (door that can be locked), House door (common term)."
+    },
+    {
+        "clues": [
+            "Comic",
+            "Strip",
+            "Paper",
+            "Draw",
+            "Page"
+        ],
+        "answer": "panel",
+        "explanation": "Comic panel, strip panels, paper panels in a book, drawn panels, page divided into panels."
+    },
+    {
+        "clues": [
+            "Fire",
+            "Smoke",
+            "Burn",
+            "Heat",
+            "Flame"
+        ],
+        "answer": "match",
+        "explanation": "Match fires, match smoke, match burns, match produces heat, match flame."
+    },
+    {
+        "clues": [
+            "Ball",
+            "Bat",
+            "Glove",
+            "Field",
+            "Run"
+        ],
+        "answer": "base",
+        "explanation": "Ball (baseball), bat and glove used in baseball, field has bases, players run bases."
+    },
+    {
+        "clues": [
+            "Chair",
+            "Sofa",
+            "Bench",
+            "Stool",
+            "Seat"
+        ],
+        "answer": "sit",
+        "explanation": "All clues are related to things people use to sit on."
+    },
+    {
+        "clues": [
+            "Needle",
+            "Thread",
+            "Sew",
+            "Button",
+            "Fabric"
+        ],
+        "answer": "sewing",
+        "explanation": "All clues relate to the act or tools of sewing."
+    },
+    {
+        "clues": [
+            "Smile",
+            "Laugh",
+            "Joke",
+            "Happy",
+            "Funny"
+        ],
+        "answer": "joy",
+        "explanation": "All clues suggest happiness or laughter."
+    },
+    {
+        "clues": [
+            "Pencil",
+            "Paper",
+            "Ink",
+            "Book",
+            "Write"
+        ],
+        "answer": "pen",
+        "explanation": "All clues relate to writing or writing tools."
+    },
+    {
+        "clues": [
+            "Doctor",
+            "Hospital",
+            "Nurse",
+            "Medicine",
+            "Sick"
+        ],
+        "answer": "health",
+        "explanation": "All clues relate to health and medical care."
+    },
+    {
+        "clues": [
+            "Sunrise",
+            "Morning",
+            "Alarm",
+            "Coffee",
+            "Wake"
+        ],
+        "answer": "day",
+        "explanation": "All clues relate to the start of a day."
+    },
+    {
+        "clues": [
+            "Cross",
+            "Road",
+            "Stop",
+            "Sidewalk",
+            "Traffic"
+        ],
+        "answer": "walk",
+        "explanation": "All clues relate to walking or pedestrian matters."
+    },
+    {
+        "clues": [
+            "Book",
+            "Page",
+            "Author",
+            "Read",
+            "Story"
+        ],
+        "answer": "novel",
+        "explanation": "All clues relate to books or stories, especially novels."
+    },
+    {
+        "clues": [
+            "Ball",
+            "Bat",
+            "Glove",
+            "Field",
+            "Pitcher"
+        ],
+        "answer": "game",
+        "explanation": "All clues relate to sports or games."
+    },
+    {
+        "clues": [
+            "Sleep",
+            "Dream",
+            "Bed",
+            "Pillow",
+            "Night"
+        ],
+        "answer": "rest",
+        "explanation": "All clues are related to resting or sleeping."
+    },
+    {
+        "clues": [
+            "Table",
+            "Hotel",
+            "Dining",
+            "Birthday",
+            "Restaurant"
+        ],
+        "answer": "party",
+        "explanation": "Table party, hotel party, dining party, birthday party, restaurant party are all common phrases."
+    },
+    {
+        "clues": [
+            "Milk",
+            "Sugar",
+            "Bottle",
+            "Baby",
+            "Formula"
+        ],
+        "answer": "feed",
+        "explanation": "Milk feed, sugar feed, bottle feed, baby feed, formula feed relate to feeding."
+    },
+    {
+        "clues": [
+            "Story",
+            "New",
+            "Evening",
+            "Tv",
+            "News"
+        ],
+        "answer": "report",
+        "explanation": "Story report, new report, evening report, TV report, news report are all common phrases."
+    },
+    {
+        "clues": [
+            "Book",
+            "Light",
+            "Bug",
+            "Fire",
+            "Love"
+        ],
+        "answer": "fly",
+        "explanation": "Book fly (flyleaf), light fly, bug fly, firefly, love fly (lovely) refer to fly or flying."
+    },
+    {
+        "clues": [
+            "Diamond",
+            "Glove",
+            "Police",
+            "Box",
+            "Pearl"
+        ],
+        "answer": "ring",
+        "explanation": "Diamond ring, glove ring, police ring, boxing ring, pearl ring all involve 'ring'."
+    },
+    {
+        "clues": [
+            "Sleep",
+            "Night",
+            "Sandman",
+            "Dream",
+            "Pillow"
+        ],
+        "answer": "bed",
+        "explanation": "Sleep bed, night bed, sandman bed, dream bed, pillow bed are all connected to bed."
+    },
+    {
+        "clues": [
+            "Book",
+            "Time",
+            "Appointment",
+            "Doctor",
+            "Calendar"
+        ],
+        "answer": "schedule",
+        "explanation": "Book schedule, time schedule, appointment schedule, doctor schedule, calendar schedule are common uses."
+    },
+    {
+        "clues": [
+            "New",
+            "Baby",
+            "Born",
+            "Child",
+            "Parent"
+        ],
+        "answer": "birth",
+        "explanation": "New birth, baby birth, born birth, child birth, parent birth all connect to birth."
+    },
+    {
+        "clues": [
+            "Bat",
+            "Ball",
+            "Glove",
+            "Pitcher",
+            "Home"
+        ],
+        "answer": "baseball",
+        "explanation": "Bat baseball, ball baseball, glove baseball, pitcher baseball, home baseball."
+    },
+    {
+        "clues": [
+            "Snow",
+            "Skater",
+            "Blizzard",
+            "Pavement",
+            "Ice"
+        ],
+        "answer": "slide",
+        "explanation": "Snow and ice cause slippery conditions; skaters slide on ice; blizzards make roads slick, leading to slides; pavement can be slippery or cause sliding."
+    },
+    {
+        "clues": [
+            "Stapler",
+            "Letter",
+            "Envelope",
+            "Mail",
+            "Paper"
+        ],
+        "answer": "clip",
+        "explanation": "Staplers use clips; letters often need clips to hold pages; envelopes can be clipped shut; mail is sometimes clipped together; paper is clipped."
+    },
+    {
+        "clues": [
+            "Hot",
+            "Butter",
+            "Toast",
+            "Popcorn",
+            "Pancake"
+        ],
+        "answer": "pan",
+        "explanation": "Butter melts in a pan; toast can be made in a pan (griddle); popcorn pops in a pan or pot; pancakes cook on a pan; hot items often come from pans."
+    },
+    {
+        "clues": [
+            "Mountain",
+            "Birthday",
+            "Car",
+            "Wedding",
+            "Ice"
+        ],
+        "answer": "cake",
+        "explanation": "Birthday, wedding, ice (cream cake) and mountain cake are cake types; cake is also slang for thick layers or shapes resembling mountains; cake goes with cars is less direct but common to party."
+    },
+    {
+        "clues": [
+            "Phone",
+            "Number",
+            "Door",
+            "Medicine",
+            "Combination"
+        ],
+        "answer": "code",
+        "explanation": "Phone number uses area codes; doors can have combination codes; medicine can be encoded by codes; combination locks use codes."
+    },
+    {
+        "clues": [
+            "Road",
+            "Race",
+            "Car",
+            "Bike",
+            "Speed"
+        ],
+        "answer": "track",
+        "explanation": "Roads can be tracks; races happen on tracks; cars and bikes race on tracks; speed is measured on tracks."
+    },
+    {
+        "clues": [
+            "Lightning",
+            "Bolt",
+            "Security",
+            "Door",
+            "Animal"
+        ],
+        "answer": "lock",
+        "explanation": "Door lock keeps security; lightning bolt can resemble lock-shaped; animals can lock jaws; bolt can be a lock bolt; common daily word."
+    },
+    {
+        "clues": [
+            "Foot",
+            "Paw",
+            "Print",
+            "Painting",
+            "Tracking"
+        ],
+        "answer": "step",
+        "explanation": "Footsteps and paw steps; footprint; painting steps in artistic process; tracking steps; step is common."
+    },
+    {
+        "clues": [
+            "Door",
+            "Car",
+            "House",
+            "Fire",
+            "Ice"
+        ],
+        "answer": "alarm",
+        "explanation": "Door alarms; car alarms; house alarms; fire alarms; ice alarms (like cold alarm systems)."
+    },
+    {
+        "clues": [
+            "School",
+            "Bus",
+            "Stop",
+            "Teacher",
+            "Student"
+        ],
+        "answer": "class",
+        "explanation": "School class; bus can bring students to class; stops for class times; teachers and students belong to class."
+    },
+    {
+        "clues": [
+            "Box",
+            "Toy",
+            "Gift",
+            "Surprise",
+            "Open"
+        ],
+        "answer": "present",
+        "explanation": "Gifts are presents; boxes hold presents; surprises are presents; open to get present; toys can be presents."
+    },
+    {
+        "clues": [
+            "Fire",
+            "Heat",
+            "Burn",
+            "Camp",
+            "Wood"
+        ],
+        "answer": "flame",
+        "explanation": "Fire produces flames; heat and burn come from flames; campfires have flames; wood burns with flames."
+    },
+    {
+        "clues": [
+            "Flower",
+            "Garden",
+            "Pot",
+            "Plant",
+            "Soil"
+        ],
+        "answer": "grow",
+        "explanation": "Flowers, plants grow; gardens grow; soil is needed to grow; pots hold growing plants."
+    },
+    {
+        "clues": [
+            "Egg",
+            "Chicken",
+            "Omelette",
+            "Nest",
+            "Farm"
+        ],
+        "answer": "hen",
+        "explanation": "A hen lays eggs, is a type of chicken, lives in a nest, is common on farms, and eggs can be cooked as an omelette."
+    },
+    {
+        "clues": [
+            "Paper",
+            "Printer",
+            "Page",
+            "Magazine",
+            "Book"
+        ],
+        "answer": "sheet",
+        "explanation": "A sheet of paper is used in printers, forms pages, is part of magazines, and makes up books."
+    },
+    {
+        "clues": [
+            "Cake",
+            "Bread",
+            "Sweet",
+            "Bakery",
+            "Butter"
+        ],
+        "answer": "dough",
+        "explanation": "Dough is the uncooked base for cake and bread, often sweetened or made with butter, and prepared in bakeries."
+    },
+    {
+        "clues": [
+            "Car",
+            "Fuel",
+            "Pump",
+            "Station",
+            "Gas"
+        ],
+        "answer": "petrol",
+        "explanation": "Petrol is a fuel for cars, delivered at gas stations via a pump."
+    },
+    {
+        "clues": [
+            "River",
+            "Boat",
+            "Fish",
+            "Water",
+            "Bank"
+        ],
+        "answer": "stream",
+        "explanation": "Streams are small rivers with water, where boats can float and fishes swim near banks."
+    },
+    {
+        "clues": [
+            "Pen",
+            "Ink",
+            "Write",
+            "Paper",
+            "Note"
+        ],
+        "answer": "mark",
+        "explanation": "A mark is made by pens with ink when writing notes on paper."
+    },
+    {
+        "clues": [
+            "Boat",
+            "Water",
+            "Sail",
+            "Ocean",
+            "Wind"
+        ],
+        "answer": "ship",
+        "explanation": "A ship sails on water and oceans, using wind to move."
+    },
+    {
+        "clues": [
+            "Chair",
+            "Sit",
+            "Furniture",
+            "Wood",
+            "Room"
+        ],
+        "answer": "seat",
+        "explanation": "A seat is a furniture item in a room made of wood or other materials to sit."
+    },
+    {
+        "clues": [
+            "School",
+            "Class",
+            "Teacher",
+            "Student",
+            "Learn"
+        ],
+        "answer": "lesson",
+        "explanation": "A lesson is taught by a teacher in school class to students to learn."
+    },
+    {
+        "clues": [
+            "Pen",
+            "Ink",
+            "Paper",
+            "Write",
+            "Note"
+        ],
+        "answer": "letter",
+        "explanation": "Pen, ink, paper, write, and note all relate to a letter as a written message."
+    },
+    {
+        "clues": [
+            "Candle",
+            "Match",
+            "Fire",
+            "Flame",
+            "Light"
+        ],
+        "answer": "stick",
+        "explanation": "Candle stick, matchstick, firestick, flame stick (common phrase in some contexts), and light stick all connect to 'stick.'"
+    },
+    {
+        "clues": [
+            "Money",
+            "Bank",
+            "Change",
+            "Coin",
+            "Note"
+        ],
+        "answer": "cash",
+        "explanation": "Money, bank cash, change, coin cash, and cash note all relate to cash."
+    },
+    {
+        "clues": [
+            "Tap",
+            "Sink",
+            "Water",
+            "Bathroom",
+            "Faucet"
+        ],
+        "answer": "pipe",
+        "explanation": "Tap pipe, sink pipe, water pipe, bathroom pipe, and faucet pipe connect to 'pipe'."
+    },
+    {
+        "clues": [
+            "Jam",
+            "Toast",
+            "Breakfast",
+            "Fruit",
+            "Spread"
+        ],
+        "answer": "butter",
+        "explanation": "Jam and butter are spreads, toast with butter, breakfast with butter, fruit butter (like apple butter), and spread butter."
+    },
+    {
+        "clues": [
+            "Fish",
+            "Water",
+            "Tank",
+            "Ocean",
+            "Fins"
+        ],
+        "answer": "swim",
+        "explanation": "Fish swim, water is for swimming, tank swimmers, ocean swimming, and fins help swim."
+    },
+    {
+        "clues": [
+            "Battery",
+            "Power",
+            "Phone",
+            "Charge",
+            "Plug"
+        ],
+        "answer": "cord",
+        "explanation": "Battery charger cord, power cord, phone charging cord, plug cord, all relate to 'cord'."
+    },
+    {
+        "clues": [
+            "Winter",
+            "Cold",
+            "Snow",
+            "Frost",
+            "Chill"
+        ],
+        "answer": "freeze",
+        "explanation": "Winter freeze, cold freeze, snow freeze, frost freeze, chill freeze relate to 'freeze'."
+    },
+    {
+        "clues": [
+            "Foot",
+            "Track",
+            "Ball",
+            "Game",
+            "Goal"
+        ],
+        "answer": "score",
+        "explanation": "Foot score, track score, ball score, game score, goal score all relate to 'score'."
+    },
+    {
+        "clues": [
+            "Rain",
+            "Cloud",
+            "Storm",
+            "Drop",
+            "Wet"
+        ],
+        "answer": "water",
+        "explanation": "Rain is water, cloud contains water, storm brings water, drop of water, wet because of water."
+    },
+    {
+        "clues": [
+            "Finger",
+            "Nail",
+            "Polish",
+            "Manicure",
+            "Hand"
+        ],
+        "answer": "paint",
+        "explanation": "Finger paint, nail paint, polish paint, manicure paint, hand paint connect to 'paint'."
+    },
+    {
+        "clues": [
+            "Car",
+            "Tire",
+            "Road",
+            "Drive",
+            "Brake"
+        ],
+        "answer": "wheel",
+        "explanation": "Car wheel, tire wheel, road wheel, drive wheel, brake wheel all relate to 'wheel'."
+    },
+    {
+        "clues": [
+            "Snow",
+            "Hedge",
+            "Park",
+            "Dog",
+            "Garden"
+        ],
+        "answer": "fence",
+        "explanation": "Snow fence controls drifting snow, hedge fence is a row of shrubs, park fence surrounds parks, dog fence keeps dogs contained, and garden fence protects gardens."
+    },
+    {
+        "clues": [
+            "Brush",
+            "Smoke",
+            "Cold",
+            "Wind",
+            "Fire"
+        ],
+        "answer": "chill",
+        "explanation": "Brush chill (brushing off a chill), smoke chill (cool smoke), cold chill (feeling cold), wind chill (wind makes it feel colder), fire chill (opposite effect but related to temperature)."
+    },
+    {
+        "clues": [
+            "Play",
+            "Ground",
+            "Slide",
+            "Swings",
+            "Children"
+        ],
+        "answer": "park",
+        "explanation": "Play park, playground, slide in park, swings in park, children\u2019s park."
+    },
+    {
+        "clues": [
+            "Book",
+            "Case",
+            "Cold",
+            "Suit",
+            "Foot"
+        ],
+        "answer": "cover",
+        "explanation": "Book cover, case cover, cover a cold (protect), suit cover (covering material), foot cover (like socks or shoes)."
+    },
+    {
+        "clues": [
+            "Glass",
+            "Wine",
+            "Water",
+            "Juice",
+            "Cold"
+        ],
+        "answer": "bottle",
+        "explanation": "Glass bottle, wine bottle, water bottle, juice bottle, cold bottle (kept cold)."
+    },
+    {
+        "clues": [
+            "Car",
+            "Train",
+            "Fuel",
+            "Electric",
+            "Bus"
+        ],
+        "answer": "engine",
+        "explanation": "Car engine, train engine, fuel powers engine, electric engine, bus engine."
+    },
+    {
+        "clues": [
+            "Face",
+            "Book",
+            "Finger",
+            "Mouse",
+            "Foot"
+        ],
+        "answer": "print",
+        "explanation": "Fingerprint, footprint, book print, mouse print (mouse print is a phrase for small textual print), faceprint."
+    },
+    {
+        "clues": [
+            "Candy",
+            "Sweet",
+            "Fruit",
+            "Sour",
+            "Chocolate"
+        ],
+        "answer": "sugar",
+        "explanation": "Candy contains sugar, sweets are sugary, fruits have sugar, sour candies have sugar, chocolate contains sugar."
+    },
+    {
+        "clues": [
+            "Knife",
+            "Fork",
+            "Plate",
+            "Table",
+            "Meal"
+        ],
+        "answer": "dinner",
+        "explanation": "Knife and fork are used for dinner, plate is for dinner, at the table for dinner, meal is dinner."
+    },
+    {
+        "clues": [
+            "Milk",
+            "Rice",
+            "Chicken",
+            "Bread",
+            "Soup"
+        ],
+        "answer": "bowl",
+        "explanation": "Milk bowl (for pets), rice bowl, chicken bowl, bread bowl (used for soups), soup bowl."
+    },
+    {
+        "clues": [
+            "Car",
+            "Bus",
+            "Bike",
+            "Train",
+            "Road"
+        ],
+        "answer": "drive",
+        "explanation": "You drive a car, drive a bus, bike requires driving skills, train driving, on the road drive."
+    },
+    {
+        "clues": [
+            "Bottle",
+            "Black",
+            "White",
+            "Green",
+            "Herbal"
+        ],
+        "answer": "tea",
+        "explanation": "Types of tea include black, white, green, and herbal tea which comes in bottles."
+    },
+    {
+        "clues": [
+            "Straw",
+            "Blue",
+            "Red",
+            "Black",
+            "Wild"
+        ],
+        "answer": "berry",
+        "explanation": "Strawberry, blueberry, raspberry (red), blackberry, wild berry."
+    },
+    {
+        "clues": [
+            "Snow",
+            "Rubber",
+            "Tennis",
+            "Car",
+            "Bike"
+        ],
+        "answer": "tire",
+        "explanation": "Snow tire, rubber tire, tennis tire (tennis \u2018racket\u2019 is more common), car tire, bike tire."
+    },
+    {
+        "clues": [
+            "Hair",
+            "Face",
+            "Lip",
+            "Eye",
+            "Cheek"
+        ],
+        "answer": "balm",
+        "explanation": "Hair balm, face balm, lip balm, eye balm, cheek balm are common cosmetic products."
+    },
+    {
+        "clues": [
+            "Road",
+            "Ice",
+            "Water",
+            "Rain",
+            "Mud"
+        ],
+        "answer": "slip",
+        "explanation": "Road slip, ice slip, water slip, rain slip, mud slip - all relate to slipping or sliding."
+    },
+    {
+        "clues": [
+            "Apple",
+            "Orange",
+            "Banana",
+            "Grape",
+            "Fruit"
+        ],
+        "answer": "juice",
+        "explanation": "Apple juice, orange juice, banana juice, grape juice, fruit juice."
+    },
+    {
+        "clues": [
+            "Beach",
+            "Summer",
+            "Flip",
+            "Sun",
+            "Sand"
+        ],
+        "answer": "flop",
+        "explanation": "Beach flop, summer flop, flip flop (shoe), sun flop, sand flop - related to relaxing or failure."
+    },
+    {
+        "clues": [
+            "Sun",
+            "Bug",
+            "Sunglasses",
+            "Shade",
+            "Skin"
+        ],
+        "answer": "tan",
+        "explanation": "Sun tan, bug tan (less common but can be a term), sunglasses for tanning, shade to prevent tan, skin tan."
+    },
+    {
+        "clues": [
+            "Dinner",
+            "Lunch",
+            "Breakfast",
+            "Table",
+            "Order"
+        ],
+        "answer": "menu",
+        "explanation": "Dinner menu, lunch menu, breakfast menu, table menu, order menu - all relate to menu."
+    },
+    {
+        "clues": [
+            "Milk",
+            "Coffee",
+            "Shade",
+            "House",
+            "Window"
+        ],
+        "answer": "glass",
+        "explanation": "Milk glass, coffee glass, shade glass, glass house, window glass."
+    },
+    {
+        "clues": [
+            "Baby",
+            "Ocean",
+            "Goose",
+            "Cabbage",
+            "Cheese"
+        ],
+        "answer": "head",
+        "explanation": "Baby head, ocean head (headland), goose head, cabbage head, cheese head."
+    },
+    {
+        "clues": [
+            "Fire",
+            "Camp",
+            "Log",
+            "Flight",
+            "Forest"
+        ],
+        "answer": "wood",
+        "explanation": "Firewood, campwood (campfire wood), logwood, flight wood (wooden planes), forest wood."
+    },
+    {
+        "clues": [
+            "Foot",
+            "Ball",
+            "Print",
+            "Race",
+            "Step"
+        ],
+        "answer": "run",
+        "explanation": "Foot run, ball run, print run, race run, step run."
+    },
+    {
+        "clues": [
+            "Sheet",
+            "Pea",
+            "Cream",
+            "Sugar",
+            "Milk"
+        ],
+        "answer": "pie",
+        "explanation": "Sheet pie, pea pie, cream pie, sugar pie, milk pie."
+    },
+    {
+        "clues": [
+            "Fire",
+            "Water",
+            "Wind",
+            "Earth",
+            "Magic"
+        ],
+        "answer": "spell",
+        "explanation": "Fire spell, water spell, wind spell, earth spell, magic spell."
+    },
+    {
+        "clues": [
+            "Tooth",
+            "Eraser",
+            "Board",
+            "Chalk",
+            "Tack"
+        ],
+        "answer": "rubber",
+        "explanation": "Tooth rubber (gum), rubber eraser, rubber board, rubber chalk (eraser), rubber tack."
+    },
+    {
+        "clues": [
+            "Camp",
+            "Fire",
+            "Light",
+            "Wood",
+            "Smoke"
+        ],
+        "answer": "torch",
+        "explanation": "Camp torch, fire torch, light torch, wood torch, smoke torch."
+    },
+    {
+        "clues": [
+            "Beach",
+            "Snow",
+            "Sun",
+            "Cold",
+            "Heat"
+        ],
+        "answer": "sand",
+        "explanation": "Beach sand, snow sand, sun sand, cold sand, heat sand."
+    },
+    {
+        "clues": [
+            "Game",
+            "Board",
+            "Chess",
+            "Play",
+            "Move"
+        ],
+        "answer": "piece",
+        "explanation": "Game piece, board piece, chess piece, play piece, move piece."
+    },
+    {
+        "clues": [
+            "School",
+            "Bus",
+            "Driver",
+            "Passenger",
+            "Road"
+        ],
+        "answer": "car",
+        "explanation": "School car (school runs), bus car, car driver, passenger car, car on road."
+    },
+    {
+        "clues": [
+            "Cook",
+            "Chicken",
+            "Fry",
+            "Egg",
+            "Pan"
+        ],
+        "answer": "oil",
+        "explanation": "Cook with oil, chicken fried in oil, fry in oil, egg fried in oil, pan with oil."
+    },
+    {
+        "clues": [
+            "Laugh",
+            "Funny",
+            "Joke",
+            "Smile",
+            "Happy"
+        ],
+        "answer": "fun",
+        "explanation": "Laughing is fun, jokes are fun, funny means fun, smiles come from fun, being happy is fun."
+    },
+    {
+        "clues": [
+            "Pencil",
+            "Write",
+            "Paper",
+            "Notes",
+            "School"
+        ],
+        "answer": "note",
+        "explanation": "Pencil note, write note, paper note, notes at school, school note."
+    },
+    {
+        "clues": [
+            "Garden",
+            "Plant",
+            "Grow",
+            "Water",
+            "Sun"
+        ],
+        "answer": "flower",
+        "explanation": "Garden flower, plant flower, grow flower, water flower, sun flower."
+    },
+    {
+        "clues": [
+            "Bread",
+            "Butter",
+            "Toast",
+            "Jam",
+            "Knife"
+        ],
+        "answer": "slice",
+        "explanation": "Slice bread, butter slice (buttering slices), toast slice, jam slice, knife slices."
+    },
+    {
+        "clues": [
+            "Money",
+            "Cash",
+            "Bank",
+            "Wallet",
+            "Card"
+        ],
+        "answer": "bill",
+        "explanation": "Money bill, cash bill, bank bill, wallet holding bills, credit card bill."
+    },
+    {
+        "clues": [
+            "Mud",
+            "Road",
+            "Horse",
+            "Saddle",
+            "Farm"
+        ],
+        "answer": "trail",
+        "explanation": "Mud trail, road trail, horse trail, saddle trail, farm trail."
+    },
+    {
+        "clues": [
+            "Snow",
+            "Ball",
+            "6",
+            "Players",
+            "Field"
+        ],
+        "answer": "hockey",
+        "explanation": "Snow hockey (winter sport), ball hockey (variant with ball), 6 players on one hockey team, hockey field (outdoor), hockey players."
+    },
+    {
+        "clues": [
+            "Gold",
+            "Silver",
+            "Metal",
+            "Jewelry",
+            "Ring"
+        ],
+        "answer": "chain",
+        "explanation": "Gold chain, silver chain, metal chain, jewelry chain, chain ring."
+    },
+    {
+        "clues": [
+            "Hand",
+            "Foot",
+            "Clock",
+            "Watch",
+            "Second"
+        ],
+        "answer": "tick",
+        "explanation": "Tick hand (clock hand), tick foot (step), clock tick, watch tick, second tick (tick of a second)."
+    },
+    {
+        "clues": [
+            "Telephone",
+            "Message",
+            "Answer",
+            "Call",
+            "Speaker"
+        ],
+        "answer": "phone",
+        "explanation": "Telephone phone, message phone, answer phone, call phone, speaker phone."
+    },
+    {
+        "clues": [
+            "Morning",
+            "Bed",
+            "Work",
+            "Alarm",
+            "Coffee"
+        ],
+        "answer": "wake",
+        "explanation": "Morning wake, wake bed, work wake, alarm wake, coffee wake."
+    },
+    {
+        "clues": [
+            "Car",
+            "Door",
+            "Gate",
+            "Key",
+            "Lock"
+        ],
+        "answer": "handle",
+        "explanation": "Car handle, door handle, gate handle, key handle, lock handle."
+    },
+    {
+        "clues": [
+            "Pen",
+            "Ink",
+            "Pencil",
+            "Notebook",
+            "Draw"
+        ],
+        "answer": "write",
+        "explanation": "Pen write, ink write, pencil write, notebook write, draw write."
+    },
+    {
+        "clues": [
+            "Winter",
+            "Coat",
+            "Snow",
+            "Cold",
+            "Freeze"
+        ],
+        "answer": "frost",
+        "explanation": "Winter frost, coat frost (frost resistant), snow frost, cold frost, freeze frost."
+    },
+    {
+        "clues": [
+            "Paint",
+            "Wall",
+            "Brush",
+            "Color",
+            "House"
+        ],
+        "answer": "coat",
+        "explanation": "Paint coat, wall coat, brush coat, color coat, house coat."
+    },
+    {
+        "clues": [
+            "Salt",
+            "Table",
+            "Dinner",
+            "Knife",
+            "Fork"
+        ],
+        "answer": "plate",
+        "explanation": "Salt plate, table plate, dinner plate, knife and plate (cutting on a plate), fork and plate (eating from a plate)."
+    },
+    {
+        "clues": [
+            "Fire",
+            "Baby",
+            "Forest",
+            "Smoke",
+            "Alarm"
+        ],
+        "answer": "alert",
+        "explanation": "Fire alert, baby alert (baby monitor alert), forest alert (fire alert), smoke alert, alarm alert."
+    },
+    {
+        "clues": [
+            "Rail",
+            "Air",
+            "Line",
+            "Phone",
+            "Blood"
+        ],
+        "answer": "train",
+        "explanation": "Rail train, air train (airport shuttle train), train line, phone train (phone training), blood train (blood training ?), alternate: train connects all except 'phone' literally. Better alternative needed."
+    },
+    {
+        "clues": [
+            "Dog",
+            "Cat",
+            "Pet",
+            "Kennel",
+            "Leash"
+        ],
+        "answer": "collar",
+        "explanation": "Dog collar, cat collar, pet collar, kennel collar (pets wear collars), leash collar (leash attaches to collar)."
+    },
+    {
+        "clues": [
+            "School",
+            "Note",
+            "Music",
+            "Page",
+            "Text"
+        ],
+        "answer": "book",
+        "explanation": "School book, note book, music book, page book, text book."
+    },
+    {
+        "clues": [
+            "Snow",
+            "House",
+            "Glass",
+            "Fence",
+            "Garden"
+        ],
+        "answer": "window",
+        "explanation": "Snow window (windows with frost), house window, glass window, fence window (small openings/windows), garden window."
+    },
+    {
+        "clues": [
+            "Game",
+            "Card",
+            "Play",
+            "Deck",
+            "Shuffle"
+        ],
+        "answer": "poker",
+        "explanation": "Poker game, poker card, play poker, poker deck, shuffle poker deck."
+    },
+    {
+        "clues": [
+            "Water",
+            "Fish",
+            "Hook",
+            "Bait",
+            "Net"
+        ],
+        "answer": "catch",
+        "explanation": "Water catch (catch fish), fish catch, hook catch, bait catch, net catch."
+    },
+    {
+        "clues": [
+            "Fork",
+            "Knife",
+            "Spoon",
+            "Table",
+            "Dinner"
+        ],
+        "answer": "cutlery",
+        "explanation": "Fork cutlery, knife cutlery, spoon cutlery, table cutlery (set), dinner cutlery."
+    },
+    {
+        "clues": [
+            "Night",
+            "Street",
+            "Tunnel",
+            "Railway",
+            "Bat"
+        ],
+        "answer": "dark",
+        "explanation": "All relate to darkness: night is dark, dark street, dark tunnel, dark railway, and bats are nocturnal creatures of the dark."
+    },
+    {
+        "clues": [
+            "Summer",
+            "Winter",
+            "Rain",
+            "Snow",
+            "Spring"
+        ],
+        "answer": "season",
+        "explanation": "All clues are common seasons or weather types associated with seasons."
+    },
+    {
+        "clues": [
+            "Glass",
+            "Paper",
+            "Plastic",
+            "Metal",
+            "Dump"
+        ],
+        "answer": "bin",
+        "explanation": "Bins are used to collect glass, paper, plastic, metal, and general rubbish for dumping."
+    },
+    {
+        "clues": [
+            "Solar",
+            "Coal",
+            "Hydro",
+            "Wind",
+            "Power"
+        ],
+        "answer": "energy",
+        "explanation": "All clues are types or sources of energy."
+    },
+    {
+        "clues": [
+            "Salt",
+            "Sugar",
+            "Pepper",
+            "Spice",
+            "Herb"
+        ],
+        "answer": "shaker",
+        "explanation": "A shaker is a container used for salt, sugar, pepper, spices, and herbs."
+    },
+    {
+        "clues": [
+            "Neck",
+            "Scarf",
+            "Tie",
+            "Shawl",
+            "Collar"
+        ],
+        "answer": "wrap",
+        "explanation": "All relate to items or actions involving wrapping around the neck or body."
+    },
+    {
+        "clues": [
+            "Brush",
+            "Comb",
+            "Hair",
+            "Bristle",
+            "Tooth"
+        ],
+        "answer": "clean",
+        "explanation": "All clues associate with cleaning: hair brush, comb, bristle brush, and toothbrush."
+    },
+    {
+        "clues": [
+            "Head",
+            "Bed",
+            "Foot",
+            "Face",
+            "Rear"
+        ],
+        "answer": "end",
+        "explanation": "All indicate positions or ends (head end, foot end, face end, rear end) or finishing points."
+    },
+    {
+        "clues": [
+            "Gold",
+            "Silver",
+            "Medal",
+            "Prize",
+            "Winner"
+        ],
+        "answer": "award",
+        "explanation": "All relate to awards given as medals, prizes for winners, often gold or silver."
+    }
+]

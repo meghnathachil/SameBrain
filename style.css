@@ -1,0 +1,984 @@
+
+:root {
+    --background: #0d0e12;
+    --surface: #191b21;
+    --accent: #d4fa76;
+    --green: #50ff9b;
+    --red: #ff405d;
+    --amber: #ffc46b;
+    --text: #f4f4f5;
+    --muted: #85858f;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--background);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: radial-gradient(
+        ellipse at 50% 40%,
+        #1a1d22 0%,
+        #0d0e12 65%
+    );
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px 6%;
+    border-bottom: 1px solid #ffffff10;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: 900;
+    letter-spacing: -2px;
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+}
+
+nav button {
+    background: transparent;
+    color: var(--muted);
+    border: 1px solid #ffffff15;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 12px;
+}
+
+main {
+    width: min(540px, 94%);
+    margin: 35px auto;
+    text-align: center;
+}
+
+.intro h1 {
+    font-size: 48px;
+    letter-spacing: -3px;
+    margin: 10px 0;
+}
+
+.intro p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.eyebrow {
+    font-size: 10px !important;
+    letter-spacing: 3px;
+    color: var(--accent) !important;
+}
+
+.modes {
+    display: flex;
+    background: #17191e;
+    padding: 5px;
+    border: 1px solid #ffffff10;
+    border-radius: 12px;
+    width: fit-content;
+    margin: 25px auto;
+}
+
+.mode {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--muted);
+}
+
+.mode.active {
+    background: #2b3023;
+    color: var(--accent);
+}
+
+.game-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 10px;
+    border-top: 1px solid #ffffff10;
+    border-bottom: 1px solid #ffffff10;
+}
+
+.game-info h2,
+.scoreboard h2 {
+    margin: 8px 0;
+    font-size: 24px;
+}
+
+.label {
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+#difficulty {
+    color: var(--accent);
+}
+
+#arena {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    margin: 10px auto;
+    --reaction: #b5b5c7;
+    isolation: isolate;
+}
+
+#arena::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(
+        circle,
+        var(--reaction),
+        transparent 65%
+    );
+    opacity: 0.035;
+    transition: opacity 0.3s;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.orbit {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    border-radius: 50%;
+    border: 1px solid #ffffff12;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+}
+
+.orbit-one {
+    width: 170px;
+    height: 170px;
+}
+
+.orbit-two {
+    width: 235px;
+    height: 235px;
+    border-style: dashed;
+    animation: rotate 30s linear infinite;
+}
+
+.orbit-three {
+    width: 300px;
+    height: 300px;
+}
+
+#connections {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    inset: 0;
+    pointer-events: none;
+}
+
+#connections line {
+    stroke: var(--reaction);
+    stroke-width: 1;
+    stroke-dasharray: 4 7;
+    opacity: 0.3;
+    transition: all 0.3s;
+}
+
+#timer-ring {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 132px;
+    height: 132px;
+    padding: 4px;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    background: conic-gradient(
+        var(--accent) 100%,
+        #2b2e35 0
+    );
+    box-shadow: 0 0 35px #d4fa7615;
+    transition: box-shadow 0.3s;
+    z-index: 2;
+}
+
+.timer-inner {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: #121419;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#timer {
+    font-size: 46px;
+    font-weight: bold;
+    font-variant-numeric: tabular-nums;
+    color: var(--accent);
+}
+
+#timer-label {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: var(--muted);
+    margin-top: 5px;
+}
+
+.clue {
+    position: absolute;
+    padding: 15px 22px;
+    min-width: 95px;
+    max-width: 38%;
+    background: #202229;
+    border: 1px solid #ffffff20;
+    border-radius: 40px;
+    font-size: 15px;
+    font-weight: 600;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 5px 20px #00000030;
+    animation: float 4s ease-in-out infinite;
+    transition: border-color 0.3s,
+                box-shadow 0.3s,
+                background 0.3s;
+    z-index: 3;
+}
+
+.clue:nth-child(1) {
+    left: 50%;
+    top: 10%;
+}
+
+.clue:nth-child(2) {
+    left: 85%;
+    top: 35%;
+    animation-delay: 0.4s;
+}
+
+.clue:nth-child(3) {
+    left: 73%;
+    top: 83%;
+    animation-delay: 0.8s;
+}
+
+.clue:nth-child(4) {
+    left: 27%;
+    top: 83%;
+    animation-delay: 1.2s;
+}
+
+.clue:nth-child(5) {
+    left: 15%;
+    top: 35%;
+    animation-delay: 1.6s;
+}
+
+/* Correct answer */
+
+#arena.correct {
+    --reaction: var(--green);
+}
+
+#arena.correct::before {
+    opacity: 0.25;
+}
+
+#arena.correct .clue {
+    border-color: var(--green);
+    background: #143426;
+    box-shadow: 0 0 25px #50ff9b55;
+}
+
+#arena.correct #connections line {
+    stroke-dasharray: none;
+    stroke-width: 2;
+    opacity: 1;
+}
+
+#arena.correct #timer-ring {
+    box-shadow: 0 0 65px #50ff9b88;
+    animation: success-pulse 0.7s ease;
+}
+
+/* Wrong answer */
+
+#arena.wrong {
+    --reaction: var(--red);
+    animation: shake 0.4s ease;
+}
+
+#arena.wrong::before {
+    opacity: 0.25;
+}
+
+#arena.wrong .clue {
+    border-color: var(--red);
+    background: #361820;
+    box-shadow: 0 0 25px #ff405d55;
+}
+
+#arena.wrong #timer-ring {
+    box-shadow: 0 0 50px #ff405d88;
+}
+
+#arena.wrong #connections line {
+    stroke-width: 2;
+    opacity: 1;
+}
+
+/* Revealed answer or timeout */
+
+#arena.revealed {
+    --reaction: var(--amber);
+}
+
+#arena.revealed::before {
+    opacity: 0.15;
+}
+
+#arena.revealed .clue {
+    border-color: var(--amber);
+    box-shadow: 0 0 15px #ffc46b33;
+}
+
+#arena.revealed #timer-ring {
+    box-shadow: 0 0 35px #ffc46b55;
+}
+
+/* Particle effects */
+
+#particles {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 5;
+}
+
+.particle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 6px;
+    height: 6px;
+    background: var(--green);
+    border-radius: 50%;
+    box-shadow: 0 0 10px var(--green);
+    animation: explode 0.9s ease-out forwards;
+}
+
+/* Input and buttons */
+
+.question {
+    font-size: 23px;
+    letter-spacing: -0.7px;
+    margin: 0 0 20px;
+}
+
+#guess-form {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    background: #191b21;
+    color: white;
+    border: 1px solid #ffffff20;
+    border-radius: 12px;
+    padding: 16px;
+    font-size: 16px;
+    outline: none;
+}
+
+input:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 15px #d4fa7615;
+}
+
+button {
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+button:hover {
+    filter: brightness(1.15);
+}
+
+.primary {
+    background: var(--accent);
+    color: #171b10;
+    border: none;
+    border-radius: 12px;
+    padding: 16px 24px;
+    font-size: 14px;
+}
+
+#start-button,
+#next-button {
+    width: 100%;
+}
+
+.text-button {
+    background: transparent;
+    border: none;
+    color: var(--muted);
+    padding: 10px;
+    font-size: 13px;
+    text-decoration: underline;
+}
+
+#message {
+    min-height: 20px;
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+/* Progress and statistics */
+
+.progress-section {
+    margin-top: 30px;
+}
+
+.progress-label {
+    display: flex;
+    justify-content: space-between;
+    color: var(--muted);
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+#progress {
+    display: flex;
+    gap: 6px;
+}
+
+.segment {
+    height: 5px;
+    flex: 1;
+    border-radius: 10px;
+    background: #292c32;
+}
+
+.segment.filled {
+    background: var(--accent);
+    box-shadow: 0 0 10px #d4fa7655;
+}
+
+.scoreboard {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+    padding: 22px 10px;
+    border-top: 1px solid #ffffff10;
+    border-bottom: 1px solid #ffffff10;
+}
+
+dialog {
+    background: #191b21;
+    color: white;
+    border: 1px solid #ffffff20;
+    border-radius: 20px;
+    padding: 30px;
+    width: min(380px, 90%);
+}
+
+dialog::backdrop {
+    background: #000000aa;
+    backdrop-filter: blur(8px);
+}
+
+.stat-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 18px 0;
+    border-bottom: 1px solid #ffffff10;
+    font-size: 14px;
+}
+
+dialog .primary {
+    width: 100%;
+    margin-top: 25px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #60616b;
+    font-size: 12px;
+}
+
+/* Animations */
+
+@keyframes float {
+    0%, 100% {
+        transform: translate(-50%, -50%);
+    }
+
+    50% {
+        transform: translate(-50%, calc(-50% - 6px));
+    }
+}
+
+@keyframes rotate {
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+@keyframes success-pulse {
+    50% {
+        transform: translate(-50%, -50%) scale(1.15);
+    }
+}
+
+@keyframes shake {
+    0%, 100% {
+        transform: translateX(0);
+    }
+
+    25%, 75% {
+        transform: translateX(-7px);
+    }
+
+    50% {
+        transform: translateX(7px);
+    }
+}
+
+@keyframes explode {
+    from {
+        transform: translate(0, 0) scale(1);
+        opacity: 1;
+    }
+
+    to {
+        transform: translate(var(--x), var(--y)) scale(0);
+        opacity: 0;
+    }
+}
+
+@media (max-width: 500px) {
+    header {
+        padding: 18px;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .intro h1 {
+        font-size: 40px;
+    }
+
+    #arena {
+        height: 340px;
+    }
+
+    .clue {
+        min-width: 75px;
+        font-size: 12px;
+        padding: 12px;
+    }
+
+    #timer-ring {
+        width: 105px;
+        height: 105px;
+    }
+
+    #timer {
+        font-size: 35px;
+    }
+
+    .orbit-three {
+        width: 260px;
+        height: 260px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* ==================================
+   SAME BRAIN ANIMATION UPDATE
+================================== */
+
+body {
+    overflow-x: hidden;
+}
+
+/* Smooth page entrance */
+
+main {
+    animation: page-enter 0.7s ease-out;
+}
+
+@keyframes page-enter {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Breathing glow */
+
+#arena:not(.correct):not(.wrong):not(.revealed)
+:not(.loading) #timer-ring {
+    animation: breathe 3s ease-in-out infinite;
+}
+
+@keyframes breathe {
+    0%, 100% {
+        box-shadow: 0 0 20px #d4fa7615;
+    }
+
+    50% {
+        box-shadow: 0 0 45px #d4fa7640;
+    }
+}
+
+/* Loading animation */
+
+#arena.loading .clue {
+    animation: loading-pulse 1s ease-in-out infinite;
+}
+
+#arena.loading #timer-ring {
+    animation: loading-ring 1.5s ease-in-out infinite;
+}
+
+@keyframes loading-pulse {
+    0%, 100% {
+        opacity: 0.35;
+    }
+
+    50% {
+        opacity: 1;
+    }
+}
+
+@keyframes loading-ring {
+    0%, 100% {
+        box-shadow: 0 0 15px #d4fa7615;
+    }
+
+    50% {
+        box-shadow: 0 0 45px #d4fa7666;
+    }
+}
+
+/* Animated connection lines */
+
+#connections line {
+    animation: flowing-line 2s linear infinite;
+}
+
+@keyframes flowing-line {
+    to {
+        stroke-dashoffset: -22;
+    }
+}
+
+/* Correct answer glow */
+
+#arena.correct::before {
+    opacity: 0.4;
+}
+
+#arena.correct .clue {
+    border-color: #50ff9b;
+    background: #143426;
+
+    box-shadow:
+        0 0 15px #50ff9b88,
+        0 0 35px #50ff9b44;
+
+    animation: connect 0.7s ease-in-out forwards;
+    animation-delay: 0s;
+}
+
+/* Words fly into the center */
+
+@keyframes connect {
+    0% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 1;
+    }
+
+    35% {
+        transform: translate(-50%, -50%) scale(1.12);
+        opacity: 1;
+    }
+
+    100% {
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%) scale(0.1);
+        opacity: 0;
+    }
+}
+
+/* Green shockwaves */
+
+#arena.correct .orbit {
+    border-color: #50ff9b;
+    border-width: 2px;
+
+    animation: shockwave 1.2s ease-out forwards;
+}
+
+#arena.correct .orbit-two {
+    animation-delay: 0.1s;
+}
+
+#arena.correct .orbit-three {
+    animation-delay: 0.2s;
+}
+
+@keyframes shockwave {
+    from {
+        transform: translate(-50%, -50%) scale(0.6);
+        opacity: 1;
+    }
+
+    to {
+        transform: translate(-50%, -50%) scale(1.8);
+        opacity: 0;
+    }
+}
+
+/* Successful connection pulse */
+
+#arena.correct #timer-ring {
+    box-shadow:
+        0 0 30px #50ff9b88,
+        0 0 80px #50ff9b44;
+
+    animation: connection-pulse 0.9s ease-out;
+}
+
+@keyframes connection-pulse {
+    0%, 100% {
+        transform: translate(-50%, -50%) scale(1);
+    }
+
+    65% {
+        transform: translate(-50%, -50%) scale(1.2);
+        box-shadow: 0 0 100px #50ff9baa;
+    }
+}
+
+/* Wrong answer glow */
+
+#arena.wrong {
+    animation: shake 0.4s ease;
+}
+
+#arena.wrong .clue {
+    background: #361820;
+    border-color: #ff405d;
+
+    box-shadow:
+        0 0 15px #ff405d88,
+        0 0 35px #ff405d44;
+}
+
+#arena.wrong .orbit {
+    border-color: #ff405d;
+    box-shadow: 0 0 20px #ff405d44;
+}
+
+#arena.wrong::before {
+    animation: error-flash 0.65s ease-out;
+}
+
+@keyframes error-flash {
+    0% {
+        opacity: 0.45;
+    }
+
+    100% {
+        opacity: 0.05;
+    }
+}
+
+/* Incorrect input animation */
+
+.input-error {
+    animation: input-shake 0.5s ease;
+}
+
+@keyframes input-shake {
+    0%, 100% {
+        transform: translateX(0);
+    }
+
+    20%, 60% {
+        transform: translateX(-5px);
+        border-color: #ff405d;
+        box-shadow: 0 0 20px #ff405d44;
+    }
+
+    40%, 80% {
+        transform: translateX(5px);
+        border-color: #ff405d;
+    }
+}
+
+/* Last five seconds */
+
+#arena.urgent:not(.wrong) #timer-ring {
+    animation: urgent-pulse 0.7s ease-in-out infinite;
+}
+
+@keyframes urgent-pulse {
+    0%, 100% {
+        box-shadow: 0 0 15px #ff405d22;
+    }
+
+    50% {
+        box-shadow: 0 0 45px #ff405d88;
+    }
+}
+
+/* Score increases */
+
+.score-pop {
+    animation: score-pop 0.6s ease;
+}
+
+@keyframes score-pop {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    40% {
+        transform: scale(1.4);
+        color: #50ff9b;
+        text-shadow: 0 0 20px #50ff9b;
+    }
+}
+
+/* Milestone celebration */
+
+.milestone-pop {
+    animation: milestone 0.8s ease;
+}
+
+@keyframes milestone {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.04);
+        filter: brightness(1.6);
+    }
+}
+
+.segment {
+    transition: background 0.3s, box-shadow 0.3s;
+}
+
+.segment.filled {
+    animation: segment-fill 0.4s ease;
+}
+
+@keyframes segment-fill {
+    from {
+        opacity: 0.3;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Interactive buttons */
+
+.primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 25px #d4fa7633;
+}
+
+.primary:active {
+    transform: scale(0.96);
+}
+
+.button-enter {
+    animation: button-enter 0.4s ease-out;
+}
+
+@keyframes button-enter {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Statistics popup */
+
+dialog[open] {
+    animation: dialog-enter 0.3s ease-out;
+}
+
+@keyframes dialog-enter {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        animation-delay: 0ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
